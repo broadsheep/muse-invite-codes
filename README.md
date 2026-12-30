@@ -6,7 +6,7 @@ Static GitHub Pages landing page for three Muse (뮤즈) invite codes and a 48-h
 
 ## Invite codes
 
-Usage counts below were confirmed on **2026-12-24 06:10 KST**. Total limits may vary by account and timing, so remaining uses are not stated.
+Usage counts below were confirmed on **2026-12-24 06:10 KST** (kept as confirmed; not re-estimated). Total limits may vary by account and timing, so remaining uses are not stated. Codes are listed in order of fewest confirmed uses first. Page text reviewed on **2026-12-30**.
 
 | Code | Usage confirmed (2026-12-24 06:10 KST) |
 | --- | --- |
@@ -22,7 +22,7 @@ Usage counts below were confirmed on **2026-12-24 06:10 KST**. Total limits may 
    - App: `Settings → Redeem token` (KO: `설정 → 추천 코드 사용`)
 3. Both the new user and the code owner receive **1 billion Muse tokens each**. The exact terms shown in the Muse app are final.
 
-Simply opening a link does not redeem a code.
+Simply opening a link does not redeem a code — the code must be typed into Settings within 48 hours of sign-up. Invite codes are always free; anyone asking for money, a password or a verification code is a scam.
 
 ## Honest disclosure
 
